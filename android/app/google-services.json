@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1055751757615",
+    "firebase_url": "https://stacato-b7971-default-rtdb.firebaseio.com",
+    "project_id": "stacato-b7971",
+    "storage_bucket": "stacato-b7971.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055751757615:android:3e3bb96396dc42f1400bda",
+        "android_client_info": {
+          "package_name": "com.example.uwannaeodksgkrry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsR7BfQsZvPwbTXv6a1J118nXLIax4t48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

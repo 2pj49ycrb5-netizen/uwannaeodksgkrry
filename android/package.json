@@ -1,0 +1,11 @@
+{
+  "name": "stacato-firestore-upload",
+  "version": "1.0.0",
+  "scripts": {
+    "upload": "node upload_enriched_schools_to_firestore.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "firebase-admin": "^13.0.0"
+  }
+}
